@@ -12,10 +12,10 @@ function projeHue(ad) {
 function SyAvatar({ ad, soyad, size = 'sm' }) {
   const bas = `${ad?.[0] || ''}${soyad?.[0] || ''}`.toUpperCase();
   const hue = projeHue((ad || '') + (soyad || ''));
-  const bg = `linear-gradient(135deg, oklch(58% 0.12 ${hue}), oklch(42% 0.15 ${hue}))`;
+  const bg = `linear-gradient(135deg, oklch(92% 0.05 ${hue}), oklch(84% 0.08 ${hue}))`;
   const cls = size === 'xs' ? 'sy-avatar sy-avatar--xs' : 'sy-avatar sy-avatar--sm';
   return (
-    <div className={cls} style={{ background: bg, color: '#fff' }}>
+    <div className={cls} style={{ background: bg, color: `oklch(35% 0.09 ${hue})` }}>
       {bas}
     </div>
   );
@@ -24,7 +24,7 @@ function SyAvatar({ ad, soyad, size = 'sm' }) {
 export default function ProjeKutu({ proje, atananCalisanlar, onRemove, loadingIds, onPasifAl }) {
   const { isOver, setNodeRef } = useDroppable({ id: proje.id });
   const hue = projeHue(proje.ad);
-  const dotColor = `oklch(62% 0.16 ${hue})`;
+  const dotColor = `oklch(75% 0.11 ${hue})`;
 
   return (
     <div

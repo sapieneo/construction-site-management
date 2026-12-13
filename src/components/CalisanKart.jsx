@@ -25,8 +25,8 @@ function SyAvatar({ calisan }) {
     <div
       className="sy-avatar"
       style={{
-        background: `linear-gradient(135deg, oklch(58% 0.12 ${hue}), oklch(42% 0.15 ${hue}))`,
-        color: '#fff',
+        background: `linear-gradient(135deg, oklch(92% 0.05 ${hue}), oklch(84% 0.08 ${hue}))`,
+        color: `oklch(35% 0.09 ${hue})`,
       }}
     >
       {bas}

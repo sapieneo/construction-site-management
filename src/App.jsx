@@ -66,7 +66,7 @@ function SidebarNav({ aktif, onNav, onAcikModal }) {
         <button className="sy-nav__user">
           <div
             className="sy-avatar"
-            style={{ background: 'linear-gradient(135deg, oklch(58% 0.12 150), oklch(42% 0.15 150))', color: '#fff', width: 34, height: 34, fontSize: 12 }}
+            style={{ background: 'linear-gradient(135deg, oklch(92% 0.05 160), oklch(84% 0.08 160))', color: 'oklch(35% 0.09 160)', width: 34, height: 34, fontSize: 12 }}
           >
             AŞ
           </div>

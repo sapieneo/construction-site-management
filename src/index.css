@@ -1,45 +1,91 @@
 @import "tailwindcss";
 
+/* Açık tema: hazır renk sınıflarının koyu zemine göre seçilmiş tonlarını çevirir */
+@theme {
+  --color-slate-50: #231f30;
+  --color-slate-100: #2f2b3d;
+  --color-slate-200: #3b3650;
+  --color-slate-300: #4b4661;
+  --color-slate-400: #635e7b;
+  --color-slate-500: #76718f;
+  --color-slate-600: #8a85a3;
+  --color-slate-700: #e3dff1;
+  --color-slate-800: #ffffff;
+  --color-slate-900: #f6f4fc;
+  --color-slate-950: #c9c3e0;
+  --color-blue-200: oklch(40% 0.11 255);
+  --color-blue-300: oklch(45% 0.12 255);
+  --color-blue-400: oklch(52% 0.13 255);
+  --color-emerald-200: oklch(40% 0.11 160);
+  --color-emerald-300: oklch(45% 0.12 160);
+  --color-emerald-400: oklch(52% 0.13 160);
+  --color-violet-200: oklch(40% 0.11 295);
+  --color-violet-300: oklch(45% 0.12 295);
+  --color-violet-400: oklch(52% 0.13 295);
+  --color-amber-200: oklch(40% 0.11 70);
+  --color-amber-300: oklch(45% 0.12 70);
+  --color-amber-400: oklch(52% 0.13 70);
+  --color-rose-200: oklch(40% 0.11 12);
+  --color-rose-300: oklch(45% 0.12 12);
+  --color-rose-400: oklch(52% 0.13 12);
+  --color-cyan-200: oklch(40% 0.11 215);
+  --color-cyan-300: oklch(45% 0.12 215);
+  --color-cyan-400: oklch(52% 0.13 215);
+  --color-indigo-200: oklch(40% 0.11 278);
+  --color-indigo-300: oklch(45% 0.12 278);
+  --color-indigo-400: oklch(52% 0.13 278);
+  --color-teal-200: oklch(40% 0.11 185);
+  --color-teal-300: oklch(45% 0.12 185);
+  --color-teal-400: oklch(52% 0.13 185);
+  --color-purple-200: oklch(40% 0.11 310);
+  --color-purple-300: oklch(45% 0.12 310);
+  --color-purple-400: oklch(52% 0.13 310);
+  --color-yellow-200: oklch(40% 0.11 85);
+  --color-yellow-300: oklch(45% 0.12 85);
+  --color-yellow-400: oklch(52% 0.13 85);
+  --color-red-200: oklch(40% 0.11 25);
+  --color-red-300: oklch(45% 0.12 25);
+  --color-red-400: oklch(52% 0.13 25);
+  --color-red-900: oklch(90% 0.06 25);
+}
+
 /* ============================================================
    Şantiye Yönetim — Design tokens
    ============================================================ */
 :root {
-  --navy-950: #070c1a;
-  --navy-900: #0b1226;
-  --navy-850: #0f182f;
-  --navy-800: #131f3b;
-  --navy-750: #1a2849;
-  --navy-700: #223360;
-  --navy-600: #2d4178;
-  --navy-500: #3d5694;
+  color-scheme: light;
 
-  --accent-hue: 32;
-  --accent: oklch(70% 0.18 var(--accent-hue));
-  --accent-bright: oklch(76% 0.19 var(--accent-hue));
-  --accent-soft: oklch(70% 0.18 var(--accent-hue) / 0.14);
-  --accent-ring: oklch(70% 0.18 var(--accent-hue) / 0.35);
-  --accent-ink: oklch(22% 0.08 var(--accent-hue));
+  --accent-hue: 42;
+  --accent: oklch(82% 0.09 var(--accent-hue));          /* pastel şeftali */
+  --accent-bright: oklch(56% 0.13 var(--accent-hue));   /* yazı ve vurgu için koyusu */
+  --accent-soft: oklch(82% 0.09 var(--accent-hue) / 0.28);
+  --accent-ring: oklch(68% 0.12 var(--accent-hue) / 0.55);
+  --accent-ink: oklch(30% 0.07 var(--accent-hue));
 
-  --ok: oklch(72% 0.16 155);
-  --warn: oklch(78% 0.15 85);
-  --err: oklch(68% 0.18 25);
+  --ok: oklch(52% 0.11 160);
+  --warn: oklch(55% 0.11 70);
+  --err: oklch(56% 0.16 22);
 
-  --ink: #eef1f8;
-  --ink-dim: #aeb7cc;
-  --ink-mute: #7c8aa8;
-  --ink-faint: #5a6784;
+  --ink: #2f2b3d;
+  --ink-dim: #4b4661;
+  --ink-mute: #6c6783;
+  --ink-faint: #938eaa;
 
-  --bg: var(--navy-950);
-  --panel: var(--navy-900);
-  --panel-2: var(--navy-850);
-  --card: var(--navy-800);
-  --card-2: var(--navy-750);
-  --border: rgba(255, 255, 255, 0.07);
-  --border-strong: rgba(255, 255, 255, 0.12);
+  --bg: #f6f4fc;
+  --panel: #ffffff;
+  --panel-2: #faf9fe;
+  --card: #ffffff;
+  --card-2: #efecf9;
+  --border: rgba(76, 62, 130, 0.12);
+  --border-strong: rgba(76, 62, 130, 0.2);
 
-  --shadow-sm: 0 1px 2px rgba(0,0,0,0.25);
-  --shadow-md: 0 8px 24px -12px rgba(0,0,0,0.55);
-  --shadow-lg: 0 20px 48px -16px rgba(0,0,0,0.55);
+  --pastel-mint: #dcf3e8;
+  --pastel-sky: #dcecfb;
+  --pastel-lilac: #ebe3fa;
+
+  --shadow-sm: 0 1px 2px rgba(76, 62, 130, 0.08);
+  --shadow-md: 0 8px 24px -12px rgba(76, 62, 130, 0.18);
+  --shadow-lg: 0 20px 48px -16px rgba(76, 62, 130, 0.22);
 
   --r-xs: 6px;
   --r-sm: 10px;
@@ -69,8 +115,8 @@ html, body {
 body {
   min-height: 100vh;
   background:
-    radial-gradient(1200px 600px at 85% -10%, oklch(70% 0.18 var(--accent-hue) / 0.08), transparent 60%),
-    radial-gradient(900px 500px at -5% 10%, oklch(55% 0.15 260 / 0.1), transparent 55%),
+    radial-gradient(1200px 600px at 85% -10%, oklch(85% 0.09 var(--accent-hue) / 0.3), transparent 60%),
+    radial-gradient(900px 500px at -5% 10%, oklch(80% 0.09 285 / 0.28), transparent 55%),
     var(--bg);
 }
 
@@ -347,7 +393,7 @@ input, select, textarea { font-family: inherit; color: inherit; }
   transition: all 0.15s;
   white-space: nowrap;
 }
-.sy-btn-primary:hover { background: var(--accent-bright); transform: translateY(-1px); }
+.sy-btn-primary:hover { background: oklch(78% 0.11 var(--accent-hue)); transform: translateY(-1px); }
 .sy-btn-ghost {
   display: inline-flex;
   align-items: center;
@@ -437,7 +483,7 @@ input, select, textarea { font-family: inherit; color: inherit; }
   align-items: center;
   justify-content: center;
 }
-.sy-fab:hover { background: var(--accent-bright); transform: scale(1.05); }
+.sy-fab:hover { background: oklch(78% 0.11 var(--accent-hue)); transform: scale(1.05); }
 @media (max-width: 960px) {
   .sy-fab { display: flex; }
 }
@@ -463,7 +509,7 @@ input, select, textarea { font-family: inherit; color: inherit; }
   overflow: hidden;
 }
 .sy-kpi--accent {
-  background: linear-gradient(135deg, var(--accent), var(--accent-bright));
+  background: linear-gradient(135deg, oklch(89% 0.07 var(--accent-hue)), oklch(83% 0.09 var(--accent-hue)));
   color: var(--accent-ink);
   border-color: transparent;
   box-shadow: 0 8px 24px -8px var(--accent-ring);
@@ -801,7 +847,7 @@ input, select, textarea { font-family: inherit; color: inherit; }
 .sy-filter-bar label { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-mute); }
 .sy-filter-bar input {
   background: var(--card-2); border: 1px solid var(--border); color: var(--ink);
-  border-radius: var(--r-sm); padding: 7px 10px; font-size: 13px; color-scheme: dark;
+  border-radius: var(--r-sm); padding: 7px 10px; font-size: 13px; color-scheme: light;
 }
 .sy-period-summary { margin: 12px 0 0; font-size: 13px; color: var(--ink-dim); }
 
@@ -825,3 +871,15 @@ input, select, textarea { font-family: inherit; color: inherit; }
   .sy-daylog__people { grid-column: 1 / -1; grid-row: 2; }
   .sy-table th, .sy-table td { padding: 9px 8px; }
 }
+
+/* Özet kutuları sırayla pastel zemin alır */
+.sy-kpis > .sy-kpi:not(.sy-kpi--accent):nth-child(4n+1) { background: oklch(93% 0.045 var(--accent-hue)); }
+.sy-kpis > .sy-kpi:not(.sy-kpi--accent):nth-child(4n+2) { background: var(--pastel-mint); }
+.sy-kpis > .sy-kpi:not(.sy-kpi--accent):nth-child(4n+3) { background: var(--pastel-sky); }
+.sy-kpis > .sy-kpi:not(.sy-kpi--accent):nth-child(4n) { background: var(--pastel-lilac); }
+
+/* Genel "button" sıfırlaması hazır renk sınıflarını ezdiği için düğme zeminleri burada verilir */
+button.bg-blue-600 { background: var(--accent); color: var(--accent-ink); }
+button.bg-emerald-700 { background: var(--pastel-mint); color: var(--ok); }
+button.bg-slate-700 { background: var(--card-2); }
+button.bg-blue-600:disabled { opacity: 0.55; }

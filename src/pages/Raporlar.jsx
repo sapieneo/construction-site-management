@@ -208,7 +208,7 @@ export default function Raporlar() {
             </div>
             <div className="sy-kpi">
               <div className="sy-kpi__label">Firma Maliyeti</div>
-              <div className="sy-kpi__value" style={{ fontSize: 18, color: 'oklch(72% 0.14 285)' }}>{toplamMaliyet.toLocaleString('tr-TR')} ₺</div>
+              <div className="sy-kpi__value" style={{ fontSize: 18, color: 'oklch(50% 0.14 290)' }}>{toplamMaliyet.toLocaleString('tr-TR')} ₺</div>
             </div>
             <div className="sy-kpi">
               <div className="sy-kpi__label">Çalışan Sayısı</div>
@@ -219,7 +219,7 @@ export default function Raporlar() {
           <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
             {/* Projeler */}
             <div>
-              <h2 className="text-lg font-bold text-white mb-4">Projeler</h2>
+              <h2 className="text-lg font-bold text-slate-100 mb-4">Projeler</h2>
 
               {/* Özet Kartlar */}
               <div className="grid grid-cols-2 gap-4 mb-5">
@@ -302,7 +302,7 @@ export default function Raporlar() {
 
             {/* Çalışanlar */}
             <div>
-              <h2 className="text-lg font-bold text-white mb-4">Çalışanlar</h2>
+              <h2 className="text-lg font-bold text-slate-100 mb-4">Çalışanlar</h2>
 
               {/* Özet Kartlar */}
               <div className="grid grid-cols-2 gap-4 mb-5">
