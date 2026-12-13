@@ -763,3 +763,65 @@ input, select, textarea { font-family: inherit; color: inherit; }
 .sy-banner--warn { background: color-mix(in oklab, var(--warn) 12%, transparent); border: 1px solid color-mix(in oklab, var(--warn) 35%, transparent); color: var(--warn); }
 .sy-banner--ok { background: color-mix(in oklab, var(--ok) 12%, transparent); border: 1px solid color-mix(in oklab, var(--ok) 35%, transparent); color: var(--ok); }
 .sy-banner--err { background: color-mix(in oklab, var(--err) 12%, transparent); border: 1px solid color-mix(in oklab, var(--err) 35%, transparent); color: var(--err); }
+
+/* ============================================================
+   Şantiye Raporu — kartlar ve detay
+   ============================================================ */
+.sy-site-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 16px; }
+.sy-site-card {
+  display: flex; flex-direction: column; text-align: left;
+  background: var(--panel); border: 1px solid var(--border); border-radius: var(--r-lg);
+  overflow: hidden; transition: border-color 0.2s, transform 0.2s;
+}
+.sy-site-card:hover, .sy-site-card:focus-visible { border-color: var(--accent-ring); transform: translateY(-2px); }
+.sy-site-card__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 16px 18px 12px; }
+.sy-site-card__head h3 { font-size: 15px; overflow-wrap: anywhere; }
+.sy-site-card__head p { margin: 4px 0 0; font-size: 12px; color: var(--ink-mute); }
+.sy-site-card__stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; padding: 0 18px 16px; flex: 1; }
+.sy-site-card__stats dt { font-size: 11px; color: var(--ink-mute); }
+.sy-site-card__stats dd { margin: 2px 0 0; font-family: var(--font-display); font-weight: 700; font-size: 16px; }
+.sy-site-card__foot {
+  display: flex; justify-content: space-between; padding: 10px 18px;
+  border-top: 1px solid var(--border); background: var(--panel-2);
+  font-size: 12px; color: var(--ink-mute);
+}
+
+.sy-badge {
+  flex-shrink: 0; font-family: var(--font-body); font-size: 11px; font-weight: 600; letter-spacing: 0;
+  padding: 3px 9px; border-radius: 999px; background: var(--card-2); color: var(--ink-mute);
+}
+.sy-badge--ok { background: color-mix(in oklab, var(--ok) 16%, transparent); color: var(--ok); }
+
+.sy-section { margin-top: 26px; }
+.sy-section-title { font-size: 14px; margin: 0 0 10px; }
+.sy-empty { margin: 0; color: var(--ink-mute); font-size: 13px; }
+.sy-kpis--money .sy-kpi__value { font-size: 22px; }
+
+.sy-filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.sy-filter-bar label { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-mute); }
+.sy-filter-bar input {
+  background: var(--card-2); border: 1px solid var(--border); color: var(--ink);
+  border-radius: var(--r-sm); padding: 7px 10px; font-size: 13px; color-scheme: dark;
+}
+.sy-period-summary { margin: 12px 0 0; font-size: 13px; color: var(--ink-dim); }
+
+.sy-table-wrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--border); border-radius: var(--r-md); }
+.sy-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.sy-table th, .sy-table td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+.sy-table th { font-size: 11px; font-weight: 600; color: var(--ink-mute); text-transform: uppercase; letter-spacing: 0.04em; }
+.sy-table th:last-child, .sy-table td:last-child { text-align: right; white-space: nowrap; }
+.sy-table tbody tr:last-child td { border-bottom: none; }
+.sy-table small { display: block; color: var(--ink-mute); font-size: 11px; }
+
+.sy-daylog { background: var(--panel); border: 1px solid var(--border); border-radius: var(--r-md); max-height: 420px; overflow-y: auto; }
+.sy-daylog__row { display: grid; grid-template-columns: 120px 1fr auto; gap: 12px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+.sy-daylog__row:last-child { border-bottom: none; }
+.sy-daylog__date small { display: block; font-size: 11px; color: var(--ink-mute); }
+.sy-daylog__people { display: flex; flex-wrap: wrap; gap: 6px; }
+.sy-daylog__people span { font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--card-2); }
+.sy-daylog__cost { font-weight: 600; white-space: nowrap; }
+@media (max-width: 640px) {
+  .sy-daylog__row { grid-template-columns: 1fr auto; }
+  .sy-daylog__people { grid-column: 1 / -1; grid-row: 2; }
+  .sy-table th, .sy-table td { padding: 9px 8px; }
+}
