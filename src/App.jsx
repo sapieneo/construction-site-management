@@ -22,6 +22,15 @@ const todayFmt = today.toLocaleDateString('tr-TR', {
   weekday: 'short', day: '2-digit', month: 'short', year: 'numeric',
 });
 
+function TerjimeIndir() {
+  return (
+    <a className="sy-nav__item" href="/Terjime.apk" download style={{ textDecoration: 'none' }}>
+      <span style={{ fontSize: 16 }}>📲</span>
+      <span>Terjime indir (Android)</span>
+    </a>
+  );
+}
+
 function SidebarNav({ aktif, onNav, onAcikModal }) {
   return (
     <aside className="sy-sidebar">
@@ -59,6 +68,9 @@ function SidebarNav({ aktif, onNav, onAcikModal }) {
           <span style={{ fontSize: 16 }}>🏢</span>
           <span>Yeni Proje</span>
         </button>
+
+        <div className="sy-nav__section">Uygulama</div>
+        <TerjimeIndir />
       </nav>
 
       {/* Footer user */}
@@ -189,6 +201,7 @@ export default function App() {
           <button className="sy-nav__item" onClick={() => { setAcikModal('proje'); setMenuAcik(false); }}>
             <span style={{ fontSize: 16 }}>🏢</span><span>+ Yeni Proje</span>
           </button>
+          <TerjimeIndir />
         </div>
       )}
 
